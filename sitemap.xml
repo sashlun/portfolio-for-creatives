@@ -45,34 +45,54 @@ For comprehensive SEO resources tailored for designers, including sitemap best p
 
 
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url>
-<loc>https://sashalun.com/</loc>
-<lastmod>2026-10-29T23:45:48+00:00</lastmod>
-<priority>1.0000</priority>
-</url>
-<url>
-<loc>https://sashalun.com/archive.html</loc>
-<lastmod>2026-10-29T23:45:48+00:00</lastmod>
-<priority>0.8000</priority>
-</url>
-<url>
-<loc>https://sashalun.com/index.html</loc>
-<lastmod>2026-10-29T23:45:48+00:00</lastmod>
-<priority>0.8000</priority>
-</url>
-<url>
-<loc>https://sashalun.com/about.html</loc>
-<lastmod>2026-10-29T23:45:48+00:00</lastmod>
-<priority>0.8000</priority>
-</url>
-<url>
-<loc>https://sashalun.com/project-1.html</loc>
-<lastmod>2026-10-29T23:45:48+00:00</lastmod>
-<priority>0.8000</priority>
-</url>
-<url>
-<loc>https://sashalun.com/404.html</loc>
-<lastmod>2026-10-29T23:45:48+00:00</lastmod>
-<priority>0.8000</priority>
-</url>
+  <url>
+       <loc>https://sashalun.com/</loc>
+       <lastmod>2026-12-07T07:07:32+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://sashalun.com/index.html</loc>
+       <lastmod>2026-12-07T07:07:33+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://sashalun.com/archive.html</loc>
+       <lastmod>2026-12-07T07:07:32+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://sashalun.com/about.html</loc>
+       <lastmod>2026-12-07T07:07:32+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://sashalun.com/wonder.html</loc>
+       <lastmod>2026-12-07T07:07:32+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://sashalun.com/mojiti.html</loc>
+       <lastmod>2026-12-07T07:07:33+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://sashalun.com/shape-shifter.html</loc>
+       <lastmod>2026-12-07T07:07:32+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://sashalun.com/404.html</loc>
+       <lastmod>2026-12-07T07:07:32+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://sashalun.com/poa.html</loc>
+       <lastmod>2026-12-07T07:07:32+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://sashalun.com/seasons-tomato.html</loc>
+       <lastmod>2026-12-07T07:07:33+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
 </urlset>
