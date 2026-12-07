@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <title>Sasha Lun Graphic Designer | Wonder</title>
+    <title>Sasha Lun Graphic Designer | Mojiti</title>
     <meta
       name="description"
-      content="When writing a meta description, keep it between 140 and 160 characters so Google can display your entire message. Don’t forget to include your keyword!"
+      content="Mojiti is an icon and gradient based packaging design for an upcoming cocktail that mixes tea, mojitos and martinis."
     />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -32,11 +32,7 @@
     />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_forward_ios"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_back_ios"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_back"
     />
     <link rel="stylesheet" href="./lightbox2/dist/css/lightbox.min.css" />
     <link rel="stylesheet" href="./styles/style.css" />
@@ -44,15 +40,17 @@
 
   <!-- TOP NAVIGATION -->
   <body class="work-page" id="top">
+    <div class="cursor"></div>
     <header class="hero-header">
       <div class="space-between-row">
-        <a href="index.html" class="play-icon nav-branding-logo">
+        <a href="index.html" class="play-icon">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="71"
             height="79"
             viewBox="0 0 71 79"
             fill="none"
+            class="nav-branding-logo"
           >
             <path
               d="M37.4906 71.7219C38.319 71.722 38.9906 72.3936 38.9906 73.2219C38.9906 74.0503 38.319 74.7219 37.4906 74.7219C36.6697 74.7219 35.92 74.7224 35.3168 74.7493C34.7172 74.7761 34.29 74.8265 33.9389 74.8577C33.9255 74.8589 33.9112 74.8598 33.8978 74.8606C33.4214 74.89 33.2255 74.8909 33.1371 74.8909C32.3087 74.8909 31.6371 74.2193 31.6371 73.3909C31.6372 72.5626 32.3087 71.8909 33.1371 71.8909C33.1539 71.8909 33.2844 71.8927 33.6967 71.8674C33.9802 71.8416 34.5146 71.7821 35.183 71.7522C35.8673 71.7217 36.6911 71.7219 37.4906 71.7219Z"
@@ -66,27 +64,27 @@
             />
           </svg>
         </a>
-        <div class="nav-branding-item align-right align-top text-icon-bento">
-          <a href="index.html" class="flip-link nav-link-primary">
+        <div class="nav-branding-item align-right align-top text-icon-list">
+          <a href="index.html" class="nav-link-primary">
             <span data-text="Work">Work</span></a
           >
           <h4>(06)</h4>
-          <a href="archive.html" class="flip-link nav-link-primary">
+          <a href="archive.html" class="nav-link-primary">
             <span data-text="Archive">Archive</span></a
           >
           <h4>(12)</h4>
-          <a href="about.html" class="flip-link nav-link-primary">
+          <a href="about.html" class="nav-link-primary">
             <span data-text="About">About</span></a
           >
           <h4>(00)</h4>
         </div>
       </div>
+      <hr class="line" />
     </header>
 
     <!-- PROJECT DESCRIPTION -->
-    <hr class="line" />
-    <section class="container">
-      <div class="column-three">
+    <section>
+      <div class="column-three container">
         <h3>Mojiti</h3>
         <p>
           Modern life can often feel like a repeating cycle with routines on
@@ -113,18 +111,18 @@
           <div class="list-horizontal">
             <h4 class="bold">Scope</h4>
             <div class="list-horizontal-wrap">
-              <h4>[ Brand Identity ]</h4>
-              <h4>[ Logo Design ]</h4>
-              <h4>[ Packaging Design ]</h4>
+              <h5>[ Brand Identity ]</h5>
+              <h5>[ Logo Design ]</h5>
+              <h5>[ Packaging Design ]</h5>
             </div>
           </div>
           <div class="list-horizontal">
             <h4 class="bold">Tools</h4>
             <div class="list-horizontal-wrap">
-              <h4>[ Blender ]</h4>
-              <h4>[ Figma ]</h4>
-              <h4>[ Photoshop ]</h4>
-              <h4>[ Illustrator ]</h4>
+              <h5>[ Blender ]</h5>
+              <h5>[ Figma ]</h5>
+              <h5>[ Photoshop ]</h5>
+              <h5>[ Illustrator ]</h5>
             </div>
           </div>
         </div>
@@ -134,67 +132,56 @@
     <!-- MAIN SECTION -->
 
     <div class="project-images">
-      <video
-        id="scrollVideo"
-        src="assets/mojiti/solo-rotation.mp4"
-        loop
-        playsinline
-        muted
-      ></video>
-
-      <script>
-        const video = document.getElementById("scrollVideo");
-
-        const observer = new IntersectionObserver(
-          (entries) => {
-            entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                video.play().catch(() => {});
-              } else {
-                video.pause();
-              }
-            });
-          },
-          { threshold: 0.5 }, // Play when at least 50% visible
-        );
-
-        observer.observe(video);
-      </script>
-
+      <div class="image-bento-two">
+        <img
+          src="assets/mojiti/rotation.gif"
+          width="1500"
+          height="1500"
+          loading="can rotation"
+          alt="can rotation"
+        />
+        <img
+          src="assets/mojiti/extras-1.png"
+          width="1500"
+          height="1500"
+          loading="stickers coasters"
+          alt="stickers coasters"
+        />
+      </div>
+      <img
+        src="assets/mojiti/pattern.jpg"
+        width="1920"
+        height="1080"
+        loading="drink pattern"
+        alt="drink pattern"
+      />
+      <img
+        src="assets/mojiti/labels.gif"
+        width="1920"
+        height="1080"
+        loading="labels"
+        alt="labels"
+      />
+      <img
+        src="assets/mojiti/extras-2.png"
+        width="1920"
+        height="1080"
+        loading="stickers coasters"
+        alt="stickers coasters"
+      />
       <img
         src="assets/mojiti/mockup-large.jpg"
         width="1920"
         height="1080"
-        loading="lazy"
-        alt="Describe your project"
-      />
-      <img
-        src="assets/mojiti/talks.png"
-        width="1920"
-        height="1080"
-        loading="lazy"
-        alt="Describe your project"
-      />
-      <img
-        src="assets/mojiti/cards.png"
-        width="1920"
-        height="1080"
-        loading="lazy"
-        alt="Describe your project"
+        loading="drink mockup dynamic"
+        alt="drink mockup dynamic"
       />
       <img
         src="assets/mojiti/mockup-three.jpg"
         width="1920"
         height="1080"
-        loading="lazy"
-        alt="Describe your project"
-      />
-      <img
-        src="assets/mojiti/hero.jpg"
-        width="1920"
-        height="1080"
-        loading="lazy"
-        alt="Describe your project"
+        loading="drink mockup three"
+        alt="drink mockup three"
       />
     </div>
 
@@ -207,23 +194,23 @@
           src="assets/personalbranding/logo-full-sashalun.svg"
           width="1920"
           height="1080"
-          loading="lazy"
-          alt="Describe your project"
+          loading="sasha logo"
+          alt="sasha logo"
           class="footer-logo"
         />
         <img
           src="assets/personalbranding/contact.svg"
           width="1920"
           height="1080"
-          loading="lazy"
-          alt="Describe your project"
+          loading="contact"
+          alt="contact"
           class="footer-logo"
         />
         <div class="list">
-          <h4 class="align-right">[ Contact ]</h4>
+          <h4 class="align-right">[ Say Hi ! ]</h4>
           <a
             href="mailto:sashameilun@gmail.com"
-            class="flip-link nav-link-primary nav-branding-item align-right"
+            class="nav-link-primary nav-branding-item align-right"
           >
             <span data-text="sashameilun@gmail.com"
               >sashameilun@gmail.com</span
@@ -232,13 +219,13 @@
           <div class="column-two-even align-right">
             <a
               href="https://www.instagram.com/sashameilun/"
-              class="flip-link nav-link-primary nav-branding-item"
+              class="nav-link-primary nav-branding-item"
             >
               <span data-text="Instagram">Instagram</span></a
             >
             <a
               href="https://www.linkedin.com/in/sasha-mei-lun/"
-              class="flip-link nav-link-primary nav-branding-item"
+              class="nav-link-primary nav-branding-item"
             >
               <span data-text="LinkedIn">LinkedIn</span></a
             >
@@ -255,23 +242,29 @@
             &lt;3
           </span>
         </p>
+        <a href="wonder.html" class="previous-button">
+          <img
+            src="assets/personalbranding/arrow-back.svg"
+            loading="arrow previous"
+            alt="arrow previous"
+            class="arrow"
+          />
+        </a>
+
+        <a href="shape-shifter.html" class="next-button">
+          <img
+            src="assets/personalbranding/arrow-forward.svg"
+            loading="arrow next"
+            alt="arrow next"
+            class="arrow"
+          />
+        </a>
         <script>
           document.getElementById("copyright-years").textContent +=
             new Date().getFullYear();
         </script>
+        <script src="./js/javascript-cursor.js"></script>
       </div>
     </section>
-    <div class="previous-button nav-branding-item">
-      <a href="seasons-tomato.html" class="nav-link-primary">
-        <span class="material-symbols-outlined"> arrow_back_ios </span>
-        Previous</a
-      >
-    </div>
-    <div class="next-button nav-branding-item">
-      <a href="shape-shifter.html" class="nav-link-primary"
-        >Next
-        <span class="material-symbols-outlined"> arrow_forward_ios </span></a
-      >
-    </div>
   </body>
 </html>

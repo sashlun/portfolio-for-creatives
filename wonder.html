@@ -4,7 +4,7 @@
     <title>Sasha Lun Graphic Designer | Wonder</title>
     <meta
       name="description"
-      content="When writing a meta description, keep it between 140 and 160 characters so Google can display your entire message. Don’t forget to include your keyword!"
+      content="Wonder is a photography and videography imaginative based backpacking brand that inspires the audience to wander British Columbia."
     />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -36,9 +36,10 @@
 
   <!-- TOP NAVIGATION -->
   <body class="work-page" id="top">
+    <div class="cursor"></div>
     <header class="hero-header">
       <div class="space-between-row">
-        <a href="index.html" class="play-icon nav-branding-logo">
+        <a href="index.html" class="play-icon">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="71"
@@ -55,28 +56,29 @@
               fill-rule="evenodd"
               clip-rule="evenodd"
               fill="#2A2A2A"
+              class="nav-branding-logo"
             />
           </svg>
         </a>
-        <div class="nav-branding-item align-right align-top text-icon-bento">
-          <a href="index.html" class="flip-link nav-link-primary">
+        <div class="nav-branding-item align-right align-top text-icon-list">
+          <a href="index.html" class="nav-link-primary">
             <span data-text="Work">Work</span></a
           >
           <h4>(06)</h4>
-          <a href="archive.html" class="flip-link nav-link-primary">
+          <a href="archive.html" class="nav-link-primary">
             <span data-text="Archive">Archive</span></a
           >
           <h4>(12)</h4>
-          <a href="about.html" class="flip-link nav-link-primary">
+          <a href="about.html" class="nav-link-primary">
             <span data-text="About">About</span></a
           >
           <h4>(00)</h4>
         </div>
       </div>
+      <hr class="line" />
     </header>
 
     <!-- PROJECT DESCRIPTION -->
-    <hr class="line" />
     <section class="container">
       <div class="column-three">
         <h3>Wonder</h3>
@@ -100,23 +102,35 @@
           alt="asteriks-icon"
         />
         <div class="list span-two">
-          <div class="list-horizontal">
+          <div class="text-text-bento">
             <h4 class="bold">Scope</h4>
             <div class="list-horizontal-wrap">
-              <h4>[ Brand Identity ]</h4>
-              <h4>[ Logo Design ]</h4>
-              <h4>[ Campaign Design ]</h4>
+              <h5>[ Brand Identity ]</h5>
+              <h5>[ Logo Design ]</h5>
+              <h5>[ Campaign Design ]</h5>
             </div>
           </div>
-          <div class="list-horizontal">
+          <div class="text-text-bento">
             <h4 class="bold">Tools</h4>
             <div class="list-horizontal-wrap">
-              <h4>[ Olympus Pen ]</h4>
-              <h4>[ After Effects ]</h4>
-              <h4>[ Premier Pro ]</h4>
-              <h4>[ Photoshop ]</h4>
-              <h4>[ Illustrator ]</h4>
-              <h4>[ Figma ]</h4>
+              <h5>[ Olympus Pen ]</h5>
+              <h5>[ After Effects ]</h5>
+              <h5>[ Premier Pro ]</h5>
+              <h5>[ Photoshop ]</h5>
+              <h5>[ Illustrator ]</h5>
+              <h5>[ Figma ]</h5>
+            </div>
+          </div>
+          <div class="text-text-bento">
+            <h4 class="bold">Thanks</h4>
+            <div class="list-horizontal-wrap">
+              <h5>[ Eric ]</h5>
+              <h5>[ Kelsea ]</h5>
+              <h5>[ Hunter ]</h5>
+              <a href="index.html" class="nav-link-primary">
+                <span data-text="Work"><h5>[ Alex ]</h5></span></a
+              >
+              <h5>[ Alexis ]</h5>
             </div>
           </div>
         </div>
@@ -126,17 +140,10 @@
     <!-- MAIN SECTION -->
 
     <div class="project-images">
-      <img
-        src="assets/wonder/hero.jpg"
-        width="1920"
-        height="1080"
-        loading="lazy"
-        alt="Describe your project"
-      />
-
       <video
         id="scrollVideo"
         src="assets/wonder/wonder-youtube-ad.mp4"
+        alt="campaign video"
         loop
         playsinline
         controls
@@ -160,114 +167,124 @@
 
         observer.observe(video);
       </script>
-
-      <img
-        src="assets/wonder/sogreat-billboard.jpg"
-        width="1920"
-        height="1080"
-        loading="lazy"
-        alt="Describe your project"
-      />
-      <div class="image-bento-two">
-        <img
-          src="assets/wonder/sogreat-insta-1.jpg"
-          width="1920"
-          height="1080"
-          loading="lazy"
-          alt="Describe your project"
-        />
-        <img
-          src="assets/wonder/sogreat-insta-2.jpg"
-          width="1920"
-          height="1080"
-          loading="lazy"
-          alt="Describe your project"
-        />
-      </div>
-      <div class="image-bento-two">
-        <img
-          src="assets/wonder/store-1.jpg"
-          width="1920"
-          height="1080"
-          loading="lazy"
-          alt="Describe your project"
-        />
-        <img
-          src="assets/wonder/store-2.jpg"
-          width="1920"
-          height="1080"
-          loading="lazy"
-          alt="Describe your project"
-        />
-      </div>
       <img
         src="assets/wonder/products.png"
         width="1920"
         height="1080"
-        loading="lazy"
-        alt="Describe your project"
+        loading="products"
+        alt="products"
+      />
+      <img
+        src="assets/wonder/web-homepage.png"
+        width="1920"
+        height="1080"
+        loading="website homepage"
+        alt="website homepage"
+      />
+      <img
+        src="assets/wonder/web-starter-trails.png"
+        width="1920"
+        height="1080"
+        loading="website trails"
+        alt="website trails"
+      />
+      <img
+        src="assets/wonder/sogreat-billboard.jpg"
+        width="1920"
+        height="1080"
+        loading="campaign billboard"
+        alt="campaign billboard"
       />
       <div class="image-bento-two">
         <img
-          src="assets/wonder/web-homepage.png"
-          width="1920"
-          height="1080"
-          loading="lazy"
-          alt="Describe your project"
+          src="assets/wonder/sogreat-insta-1.jpg"
+          width="1500"
+          height="1500"
+          loading="campaign instagram 1"
+          alt="campaign instagram 1"
         />
         <img
-          src="assets/wonder/web-starter-trails.png"
-          width="1920"
-          height="1080"
-          loading="lazy"
-          alt="Describe your project"
+          src="assets/wonder/sogreat-insta-2.jpg"
+          width="1500"
+          height="1500"
+          loading="campaign instagram 2"
+          alt="campaign instagram 2"
+        />
+      </div>
+      <img
+        src="assets/wonder/extras.png"
+        width="1920"
+        height="1080"
+        loading="bingo keychain"
+        alt="bingo keychain"
+      />
+      <div class="image-bento-two">
+        <img
+          src="assets/wonder/store-1.jpg"
+          width="1500"
+          height="1500"
+          loading="store sign 1"
+          alt="store sign 1"
+        />
+        <img
+          src="assets/wonder/store-2.jpg"
+          width="1500"
+          height="1500"
+          loading="store sign 2"
+          alt="store sign 2"
         />
       </div>
       <img
         src="assets/wonder/brandguide.png"
         width="1920"
         height="1080"
-        loading="lazy"
-        alt="Describe your project"
+        loading="brand guide"
+        alt="brand guide"
       />
-      <div class="image-bento-three">
-        <img
-          src="assets/wonder/bts-1.jpg"
-          width="1920"
-          height="1080"
-          loading="lazy"
-          alt="Describe your project"
-        />
-        <img
-          src="assets/wonder/bts-2.jpg"
-          width="1920"
-          height="1080"
-          loading="lazy"
-          alt="Describe your project"
-        />
-        <img
-          src="assets/wonder/bts-3.jpg"
-          width="1920"
-          height="1080"
-          loading="lazy"
-          alt="Describe your project"
-        />
-      </div>
-
+      <img
+        src="assets/wonder/hero.jpg"
+        width="1920"
+        height="1080"
+        loading="logo"
+        alt="logo"
+      />
       <div class="image-bento-two">
         <img
           src="assets/wonder/sketch-1.png"
           width="1920"
           height="1080"
-          loading="lazy"
-          alt="Describe your project"
+          loading="sketch 1"
+          alt="sketch 1"
         />
         <img
           src="assets/wonder/sketch-2.png"
           width="1920"
           height="1080"
-          loading="lazy"
-          alt="Describe your project"
+          loading="sketch 2"
+          alt="sketch 2"
+        />
+      </div>
+      <div class="image-bento-three">
+        <img
+          src="assets/wonder/bts-1.jpg"
+          width="1920"
+          height="1080"
+          loading="behind the scenes 1"
+          alt="behind the scenes 1"
+        />
+        <img
+          src="assets/wonder/bts-2.jpg"
+          width="1920"
+          height="1080"
+          loading="behind the scenes 1"
+          alt="behind the scenes 2"
+        />
+        <img
+          src="assets/wonder/bts-3.jpg"
+          width="1920"
+          height="1080"
+          loading="behind the scenes 3"
+          alt="behind the scenes 3"
         />
       </div>
     </div>
@@ -281,23 +298,23 @@
           src="assets/personalbranding/logo-full-sashalun.svg"
           width="1920"
           height="1080"
-          loading="lazy"
-          alt="Describe your project"
+          loading="sasha logo"
+          alt="sasha logo"
           class="footer-logo"
         />
         <img
           src="assets/personalbranding/contact.svg"
           width="1920"
           height="1080"
-          loading="lazy"
-          alt="Describe your project"
+          loading="contact"
+          alt="contact"
           class="footer-logo"
         />
         <div class="list">
-          <h4 class="align-right">[ Contact ]</h4>
+          <h4 class="align-right">[ Say Hi ! ]</h4>
           <a
             href="mailto:sashameilun@gmail.com"
-            class="flip-link nav-link-primary nav-branding-item align-right"
+            class="nav-link-primary nav-branding-item align-right"
           >
             <span data-text="sashameilun@gmail.com"
               >sashameilun@gmail.com</span
@@ -306,13 +323,13 @@
           <div class="column-two-even align-right">
             <a
               href="https://www.instagram.com/sashameilun/"
-              class="flip-link nav-link-primary nav-branding-item"
+              class="nav-link-primary nav-branding-item"
             >
               <span data-text="Instagram">Instagram</span></a
             >
             <a
               href="https://www.linkedin.com/in/sasha-mei-lun/"
-              class="flip-link nav-link-primary nav-branding-item"
+              class="nav-link-primary nav-branding-item"
             >
               <span data-text="LinkedIn">LinkedIn</span></a
             >
@@ -329,15 +346,22 @@
             &lt;3
           </span>
         </p>
+
+        <a href="mojiti.html" class="next-button">
+          <img
+            src="assets/personalbranding/arrow-forward.svg"
+            loading="arrow next"
+            alt="arrow next"
+            class="arrow"
+          />
+        </a>
+
         <script>
           document.getElementById("copyright-years").textContent +=
             new Date().getFullYear();
         </script>
+        <script src="./js/javascript-cursor.js"></script>
       </div>
     </section>
-
-    <div class="next-button nav-branding-item">
-      <a href="seasons-tomato.html" class="nav-link-primary">Next Project</a>
-    </div>
   </body>
 </html>

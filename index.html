@@ -4,7 +4,7 @@
     <title>Sasha Lun Graphic Designer</title>
     <meta
       name="description"
-      content="When writing a meta description, keep it between 140 and 160 characters so Google can display your entire message. Don’t forget to include your keyword!"
+      content="Sasha Lun is a branding graphic designer based in Vancouver, Canada. She's a full time creative try-hard and part time rain enthousiast."
     />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -19,14 +19,6 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css"
     />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=south_east"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_outward"
-    />
     <script
       src="https://kit.fontawesome.com/d005e01aa1.js"
       crossorigin="anonymous"
@@ -36,15 +28,17 @@
 
   <!-- TOP NAVIGATION -->
   <body class="work-page" id="top">
+    <div class="cursor"></div>
     <header class="hero-header">
       <div class="space-between-row">
-        <a href="index.html" class="play-icon nav-branding-logo">
+        <a href="index.html" class="play-icon">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="71"
             height="79"
             viewBox="0 0 71 79"
             fill="none"
+            class="nav-branding-logo"
           >
             <path
               d="M37.4906 71.7219C38.319 71.722 38.9906 72.3936 38.9906 73.2219C38.9906 74.0503 38.319 74.7219 37.4906 74.7219C36.6697 74.7219 35.92 74.7224 35.3168 74.7493C34.7172 74.7761 34.29 74.8265 33.9389 74.8577C33.9255 74.8589 33.9112 74.8598 33.8978 74.8606C33.4214 74.89 33.2255 74.8909 33.1371 74.8909C32.3087 74.8909 31.6371 74.2193 31.6371 73.3909C31.6372 72.5626 32.3087 71.8909 33.1371 71.8909C33.1539 71.8909 33.2844 71.8927 33.6967 71.8674C33.9802 71.8416 34.5146 71.7821 35.183 71.7522C35.8673 71.7217 36.6911 71.7219 37.4906 71.7219Z"
@@ -58,16 +52,16 @@
             />
           </svg>
         </a>
-        <div class="nav-branding-item align-right align-top text-icon-bento">
-          <a href="index.html" class="flip-link nav-link-primary">
+        <div class="nav-branding-item align-right align-top text-icon-list">
+          <a href="index.html" class="nav-link-primary">
             <span data-text="Work">Work</span></a
           >
           <h4>(06)</h4>
-          <a href="archive.html" class="flip-link nav-link-primary">
+          <a href="archive.html" class="nav-link-primary">
             <span data-text="Archive">Archive</span></a
           >
           <h4>(12)</h4>
-          <a href="about.html" class="flip-link nav-link-primary">
+          <a href="about.html" class="nav-link-primary">
             <span data-text="About">About</span></a
           >
           <h4>(00)</h4>
@@ -76,34 +70,40 @@
 
       <!-- HEADER -->
 
-      <div class="container hero list-section">
-        <img
-          src="assets/personalbranding/hero.svg"
-          width="1920"
-          height="1080"
-          class=""
-          loading="lazy"
-          alt="Describe your project"
-        />
+      <div class="container hero">
+        <picture>
+          <source
+            media="(max-width: 768px)"
+            srcset="assets/personalbranding/hero-animation-mobile.svg"
+          />
+          <img
+            src="assets/personalbranding/hero-animation.svg"
+            alt="hero-animation"
+          />
+        </picture>
         <h4 class="align-center">
-          Full time creative try-hard, part time silly adventurer
+          Full time creative try-hard, part time rain enthousiast
         </h4>
       </div>
       <div class="space-between-row align-bottom">
-        <h4 class="align-left">
-          selected work
-          <span class="material-symbols-outlined"> south_east </span>
-        </h4>
+        <div class="text-icon-bento">
+          <h4 class="align-left">selected work</h4>
+          <img
+            src="assets/personalbranding/arrow-south-east.svg"
+            loading="arrow next"
+            alt="arrow next"
+            class="arrow-small"
+          />
+        </div>
         <div class="list">
           <h4 class="align-right">@sashameilun</h4>
           <h4>sashameilun@gmail.com</h4>
         </div>
       </div>
+      <hr class="line" />
     </header>
 
     <!-- MAIN SECTION -->
-    <hr class="line" />
-
     <section>
       <div class="project-row-one">
         <a class="project-option" href="wonder.html">
@@ -113,46 +113,26 @@
           </div>
           <div class="project-cover">
             <img
-              src="assets/wonder/cover.jpg"
+              src="assets/wonder/groupcamp2.gif"
               width="1920"
               height="1080"
-              loading="lazy"
-              alt="Describe your project"
+              loading="wonder"
+              alt="wonder"
             />
           </div>
           <div class="space-between-row">
-            <h4>Branding / Campaign</h4>
-            <h4>
-              View
-              <span class="material-symbols-outlined"> arrow_outward </span>
-            </h4>
+            <h5>Branding / Campaign</h5>
+            <div class="text-icon-bento">
+              <h5>View</h5>
+              <img
+                src="assets/personalbranding/arrow-north-east.svg"
+                loading="arrow north east"
+                alt="arrow north east"
+                class="arrow-small"
+              />
+            </div>
           </div>
         </a>
-
-        <a class="project-option" href="seasons-tomato.html">
-          <div class="space-between-row align-bottom">
-            <h2 class="align-left">Season's Tomato</h2>
-            <h4 class="right-align">Unconventianal by season</h4>
-          </div>
-          <div class="project-cover">
-            <img
-              src="assets/seasonstomato/cover.jpg"
-              width="1920"
-              height="1080"
-              loading="lazy"
-              alt="Describe your project"
-            />
-          </div>
-          <div class="space-between-row">
-            <h4>Packaging</h4>
-            <h4>
-              View
-              <span class="material-symbols-outlined"> arrow_outward </span>
-            </h4>
-          </div>
-        </a>
-      </div>
-      <div class="project-row-two">
         <a class="project-option" href="mojiti.html">
           <div class="space-between-row align-bottom">
             <h2>Mojiti</h2>
@@ -160,90 +140,150 @@
           </div>
           <div class="project-cover">
             <img
-              src="assets/mojiti/cover.jpg"
+              src="assets/mojiti/rotation-hero.gif"
               width="1920"
               height="1080"
-              loading="lazy"
-              alt="Describe your project"
+              loading="mojiti"
+              alt="mojiti"
+              class="original-img"
             />
           </div>
           <div class="space-between-row">
-            <h4>Branding / Packaging</h4>
-            <h4>
-              View
-              <span class="material-symbols-outlined"> arrow_outward </span>
-            </h4>
-          </div>
-        </a>
-
-        <a class="project-option" href="shape-shifter.html">
-          <div class="space-between-row align-bottom">
-            <h2>Shape-Shifters</h2>
-            <h4 class="right-align">Find Belonging</h4>
-          </div>
-          <div class="project-cover">
-            <img
-              src="assets/shapeshifter/cover.jpg"
-              width="1920"
-              height="1080"
-              loading="lazy"
-              alt="Describe your project"
-            />
-          </div>
-          <div class="space-between-row">
-            <h4>Typeface</h4>
-            <h4>
-              View
-              <span class="material-symbols-outlined"> arrow_outward </span>
-            </h4>
+            <h5>Branding / Packaging</h5>
+            <div class="text-icon-bento">
+              <h5>View</h5>
+              <img
+                src="assets/personalbranding/arrow-north-east.svg"
+                loading="arrow north east"
+                alt="arrow north east"
+                class="arrow-small"
+              />
+            </div>
           </div>
         </a>
       </div>
-
-      <div class="project-row-three align-bottom">
-        <a class="project-option align-bottom" href="404.html">
-          <div class="space-between-row">
-            <h2>Poa</h2>
-            <h4 class="right-align">Carry your worth</h4>
+      <div class="project-row-two">
+        <a class="project-option" href="shape-shifter.html">
+          <div class="space-between-row align-bottom">
+            <h2>Shape-Shifters</h2>
+            <h4 class="right-align">Where Stars Belong</h4>
           </div>
           <div class="project-cover">
             <img
-              src="assets/poa/cover.jpg"
+              src="assets/shapeshifter/f.gif"
               width="1920"
               height="1080"
-              loading="lazy"
-              alt="Describe your project"
+              loading="Shape-Shifters"
+              alt="Shape-Shifters"
+              class="original-img"
             />
           </div>
           <div class="space-between-row">
-            <h4>Branding / Campaign</h4>
-            <h4>
-              View
-              <span class="material-symbols-outlined"> arrow_outward </span>
-            </h4>
+            <h5>Typeface</h5>
+            <div class="text-icon-bento">
+              <h5>View</h5>
+              <img
+                src="assets/personalbranding/arrow-north-east.svg"
+                width="500"
+                height="500"
+                loading="arrow north east"
+                alt="arrow north east"
+                class="arrow-small"
+              />
+            </div>
           </div>
         </a>
-
         <a class="project-option" href="404.html">
           <div class="space-between-row align-bottom">
             <h2>Daoism</h2>
-            <h4 class="right-align">Cultivating life's invisible flow</h4>
+            <h4 class="right-align">The Study of the Way</h4>
           </div>
           <div class="project-cover">
             <img
               src="assets/dao/cover.jpg"
               width="1920"
               height="1080"
-              loading="lazy"
-              alt="Describe your project"
+              loading="daoism"
+              alt="daoism"
+              class="original-img"
             />
           </div>
           <div class="space-between-row">
-            <h4>Board Game</h4>
-            <h4>
-              View
-              <span class="material-symbols-outlined"> arrow_outward </span>
-            </h4>
+            <h5>Board Game / Zine</h5>
+            <div class="text-icon-bento">
+              <h5>View</h5>
+              <img
+                src="assets/personalbranding/arrow-north-east.svg"
+                width="500"
+                height="500"
+                loading="arrow north east"
+                alt="arrow north east"
+                class="arrow-small"
+              />
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="project-row-three align-bottom">
+        <a class="project-option align-bottom" href="poa.html">
+          <div class="space-between-row">
+            <h2>Poa</h2>
+            <h4 class="right-align">Carry your worth</h4>
+          </div>
+          <div class="project-cover">
+            <img
+              src="assets/poa/cover.gif"
+              width="1920"
+              height="1080"
+              loading="poa"
+              alt="poa"
+              class="original-img"
+            />
+          </div>
+          <div class="space-between-row">
+            <h5>Branding / Campaign</h5>
+            <div class="text-icon-bento">
+              <h5>View</h5>
+              <img
+                src="assets/personalbranding/arrow-north-east.svg"
+                width="500"
+                height="500"
+                loading="arrow north east"
+                alt="arrow north east"
+                class="arrow-small"
+              />
+            </div>
+          </div>
+        </a>
+        <a class="project-option" href="seasons-tomato.html">
+          <div class="space-between-row align-bottom">
+            <h2 class="align-left">Season's Tomato</h2>
+            <h4 class="right-align">Unconventianal by season</h4>
+          </div>
+          <div class="project-cover">
+            <img
+              src="assets/seasonstomato/tomato-swap3.gif"
+              width="1920"
+              height="1080"
+              loading="season's tomato"
+              alt="season's tomato"
+              class="original-img"
+            />
+          </div>
+          <div class="space-between-row">
+            <h5>Packaging</h5>
+            <div class="text-icon-bento">
+              <h5>View</h5>
+              <img
+                src="assets/personalbranding/arrow-north-east.svg"
+                width="500"
+                height="500"
+                loading="arrow north east"
+                alt="arrow north east"
+                class="arrow-small"
+              />
+            </div>
           </div>
         </a>
       </div>
@@ -258,38 +298,38 @@
           src="assets/personalbranding/logo-full-sashalun.svg"
           width="1920"
           height="1080"
-          loading="lazy"
-          alt="Describe your project"
+          loading="sasha logo"
+          alt="sasha logo"
           class="footer-logo"
         />
         <img
           src="assets/personalbranding/contact.svg"
           width="1920"
           height="1080"
-          loading="lazy"
-          alt="Describe your project"
+          loading="contact"
+          alt="contact"
           class="footer-logo"
         />
-        <div class="list">
-          <h4 class="align-right">[ Contact ]</h4>
+        <div class="footer-socials">
+          <h4>[ Say Hi ! ]</h4>
           <a
             href="mailto:sashameilun@gmail.com"
-            class="flip-link nav-link-primary nav-branding-item align-right"
+            class="nav-link-primary nav-branding-item"
           >
             <span data-text="sashameilun@gmail.com"
               >sashameilun@gmail.com</span
             ></a
           >
-          <div class="column-two-even align-right">
+          <div class="text-icon-bento">
             <a
               href="https://www.instagram.com/sashameilun/"
-              class="flip-link nav-link-primary nav-branding-item"
+              class="nav-link-primary nav-branding-item"
             >
               <span data-text="Instagram">Instagram</span></a
             >
             <a
               href="https://www.linkedin.com/in/sasha-mei-lun/"
-              class="flip-link nav-link-primary nav-branding-item"
+              class="nav-link-primary nav-branding-item"
             >
               <span data-text="LinkedIn">LinkedIn</span></a
             >
@@ -310,6 +350,7 @@
           document.getElementById("copyright-years").textContent +=
             new Date().getFullYear();
         </script>
+        <script src="./js/javascript-cursor.js"></script>
       </div>
     </section>
   </body>

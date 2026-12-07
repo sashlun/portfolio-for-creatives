@@ -193,14 +193,7 @@
 html {
   box-sizing: border-box; /* Makes sure padding and borders don't add extra width to elements */
   scroll-behavior: smooth; /* Adds smooth scrolling between sections */
-  cursor:
-    url("../assets/personalbranding/cursor.svg"), auto !important; /* Custom cursor (change the URL below to use your own) */
-
-  a,
-  button,
-  .custom-clickable {
-    cursor: url("../assets/personalbranding/pointer.svg"), pointer;
-  }
+  cursor: none !important;
 
   /* TODO: Replace the URL above to add a custom cursor. 
      If you want to use the default browser cursor, just delete this line. */
@@ -220,6 +213,12 @@ body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+  cursor: none !important;
+}
+
+a:hover,
+button:hover {
+  cursor: none;
 }
 
 /* ------------------------------- */
@@ -293,9 +292,6 @@ svg {
 /* ------------------------------ */
 
 /* Smooth transition when applying transformations – improves hover experience */
-.rotate {
-  transition: transform;
-}
 
 /* ----------------------------- */
 /* 📦 Padding Utilities (Mobile First) */
@@ -433,7 +429,7 @@ h1 {
 /*Project Titles*/
 h2 {
   font-size: 1.25rem;
-  line-height: 1.25;
+  line-height: 1;
   font-weight: 600;
   color: var(--h2-color);
   text-transform: uppercase;
@@ -461,11 +457,11 @@ h4 {
 }
 
 h5 {
-  font-size: 0.5rem;
-  line-height: 1;
-  margin-bottom: 1rem;
-  color: var(--h5-color);
-  font-weight: 400;
+  font-size: 0.8rem;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--h4-color);
+  font-weight: 300;
   text-wrap: balance;
 }
 
@@ -484,7 +480,7 @@ h6 {
 
 p {
   font-size: 1rem;
-  line-height: 1.3;
+  line-height: 1.5;
   font-weight: 500;
   text-wrap: balance;
 }
@@ -604,6 +600,20 @@ sup {
   justify-content: end;
 }
 
+.arrow {
+  height: 1rem;
+  width: auto;
+}
+
+.arrow-small {
+  height: 0.6rem;
+  width: auto;
+}
+
+.tools {
+  font-weight: 300;
+}
+
 /*
 
 ██   ██ ██    ██ ██████  ███████ ██████  ██      ██ ███    ██ ██   ██ ███████ 
@@ -655,9 +665,11 @@ a:active {
 a.nav-link-primary {
   color: var(--color-nav-link);
   transition: color 0.25s ease-in-out;
+  font-weight: 600;
 }
 a.nav-link-primary:hover {
   color: var(--color-nav-link-hover);
+  font-weight: 800;
 }
 
 a.nav-link-projects {
@@ -699,6 +711,28 @@ a.underline:hover {
 .hover-underline:hover::after {
   transform: scaleX(1);
   transform-origin: bottom left;
+}
+
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  background-color: #719a00;
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(1);
+  z-index: 9999;
+  transition: transform 0.3s ease-in-out;
+}
+
+.cursor.is-hovering {
+  transform: translate(-50%, -50%) scale(2);
+  border: 1.5px solid #719a00;
+  border-radius: 50%;
+  background-color: transparent;
+  z-index: 9999;
 }
 
 /* -------------------------------------------------------------------------- */
@@ -756,10 +790,21 @@ a.underline:hover {
 /* -------------------------------------------------------------------------- */
 
 .hero {
-  min-height: 50vh;
+  height: 75vh;
   display: flex;
-  justify-content: center; /* Aligns horizontally */
+  flex-direction: column;
+
+  justify-content: center;
   align-items: center;
+  gap: 2rem;
+}
+
+.hero picture {
+  height: 20rem;
+}
+
+.hero img {
+  height: 20rem;
 }
 
 .container {
@@ -831,26 +876,12 @@ a.underline:hover {
 }
 
 .nav-branding-logo {
-  width: 10rem;
+  width: 4.5rem;
+  overflow: visible;
 }
 
-.hero-icon {
-  font-size: 4rem;
-}
-
-.project-1-hero {
-  background-image:
-    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-    url(assets/wonder/wonder-hero.jpg);
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  height: calc(100vh - 70px);
-
-  /* Flexbox centers the text overlay inside the hero box */
-  display: flex;
-  justify-content: center;
-  align-items: center;
+.error-svg {
+  width: 20rem;
 }
 
 /*
@@ -934,57 +965,36 @@ a.underline:hover {
 .work-sidebar-wrapper {
 }
 
-/* Work Sidebar on Mobile */
-.work-sidebar {
-  width: 100%;
-  background: var(
-    --color-bg-sidebar-work
-  ); /* Background color for the sidebar */
-}
-
-/* Main Work Area with Sidebar on Mobile */
-.work-details {
-  width: 100%;
-}
-
 /* Defining the work page grid */
-.grid-six {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1rem;
-}
-
-.grid-four {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1rem;
-}
-
-.grid-ten {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1rem;
-}
-
-.grid-twelve {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1rem;
-}
 
 .project-cover {
+  position: relative;
   display: inline-block;
-  vertical-align: top;
   overflow: hidden;
 }
 
 .project-cover img {
-  transition: all 0.3s ease-in-out;
-  backface-visibility: hidden;
+  display: block;
+  height: auto;
+  transition: transform 0.3s ease-in-out;
+  object-fit: cover;
 }
 
 .project-cover:hover img {
-  transform: scale(1.03);
+  transform: scale(1.05);
+}
+
+.project-cover .hover-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+  transform: scale(1.05);
+}
+
+.project-cover:hover .hover-img {
+  opacity: 1;
 }
 
 /* Individual Work Grid Item */
@@ -1186,23 +1196,51 @@ a.underline:hover {
 }
 
 .text-icon-bento {
-  display: grid;
-  grid-template-columns: 3fr 1fr;
-  grid-template-rows: repeat(3, 1fr);
-  gap: 0.5rem;
-}
-
-.icon-text-bento {
   display: flex;
   flex-direction: row;
-  gap: var(--gap-small);
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.text-text-bento {
+  display: grid;
+  grid-template-columns: 1fr 8fr;
+  gap: 1rem;
+}
+
+.text-icon-list {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 0.5rem;
+  align-items: center;
 }
 
 .list {
   display: flex;
   flex-direction: column;
-  row-gap: var(--gap-tiny);
-  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.list-services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  gap: 0.5rem;
+}
+
+.footer-socials {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+  width: 14rem;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: flex-end;
 }
 
 .list-section {
@@ -1235,6 +1273,35 @@ a.underline:hover {
   grid-template-columns: 1fr;
   gap: 1.5rem;
 }
+
+.image-hover-container {
+  position: relative;
+  display: inline-block;
+  width: 100%; /* Set to your desired width */
+}
+
+.half {
+  width: 100%;
+  height: auto;
+}
+
+.image-hover-container img {
+  width: 100%;
+  display: block;
+}
+
+.hover-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.image-hover-container:hover .hover-image {
+  opacity: 1;
+}
+
 /* Note: Using 'fr' units ensures proper scaling across devices */
 
 /* 
@@ -1540,11 +1607,6 @@ a.next-icon:hover path {
   align-items: center;
 }
 
-.arrow {
-  width: 3.5rem;
-  height: 2rem;
-}
-
 /* ------------------------------- */
 /* 📜 Project info list styles */
 /* ------------------------------- */
@@ -1564,10 +1626,15 @@ a.next-icon:hover path {
   left: 0;
   z-index: 1000; /* Keeps it on top of other elements */
   margin: 1rem; /* Optional spacing from the edge */
-  background-color: #719a00;
+  background-color: var(--color-nav-link);
   border: none;
   border-radius: 2px;
   padding: 0.5rem 0.8rem;
+}
+
+.previous-button:hover {
+  background-color: var(--color-nav-link-hover);
+  transition: 0.2s ease;
 }
 
 .next-button {
@@ -1576,10 +1643,15 @@ a.next-icon:hover path {
   right: 0;
   z-index: 1000; /* Keeps it on top of other elements */
   margin: 1rem; /* Optional spacing from the edge */
-  background-color: #719a00;
+  background-color: var(--color-nav-link);
   border: none;
   border-radius: 2px;
   padding: 0.5rem 0.8rem;
+}
+
+.next-button:hover {
+  background-color: var(--color-nav-link-hover);
+  transition: 0.2s ease;
 }
 
 .padding-project {
@@ -1739,29 +1811,30 @@ For common layout or effects, continue using the base utility classes
 to keep your styles reusable and consistent.
 */
 
-.play-options {
-  display: grid;
-  grid-template-columns: 1fr; /* Single column layout */
-  min-height: auto; /* Allows footer to expand based on content, no fixed height */
-  padding: var(--padding-jumbo); /* Internal spacing */
-  grid-gap: 3rem; /* Consistent spacing between sections */
-  align-items: center;
-  justify-content: center;
-}
-
 a.play-icon path {
   fill: var(--color-nav-link);
   transition: fill 0.2s ease;
+  transition: transform 0.2s ease;
+  transform-origin: center;
 }
 
 a.play-icon:hover path {
   fill: var(--color-nav-link-hover);
+  transform: scale(1.05);
 }
 
-.arrow {
-  height: auto;
-  width: 2rem;
+a.error-icon path {
+  fill: var(--color-nav-link);
+  transition: fill 0.2s ease;
+  transition: transform 0.2s ease;
+  transform-origin: center;
 }
+
+a.error-icon:hover path {
+  fill: var(--color-nav-link-hover);
+  transform: scale(1.015);
+}
+
 /*
 
 ███████ ██   ██ ███████ ████████  ██████ ██   ██ ██████   ██████   ██████  ██   ██ 
@@ -1773,11 +1846,6 @@ a.play-icon:hover path {
 */
 
 /* Sketchbook Page Styles */
-
-.sketchbook-page {
-  display: grid;
-  place-items: center;
-}
 
 /*
 
@@ -1802,50 +1870,59 @@ a.play-icon:hover path {
     order: 0; /* Moves the second item to the top */
   }
 
-  .grid-six {
-    grid-template-columns: repeat(6, 1fr);
-    gap: 2rem;
-  }
-
-  .grid-four {
-    grid-template-columns: repeat(4, 1fr);
-    gap: 2rem;
-  }
-
-  .grid-ten {
-    grid-template-columns: repeat(10, 1fr);
-  }
-
-  .grid-twelve {
-    grid-template-columns: repeat(12, 1fr);
-    grid-template-rows: 1fr 2fr 1fr 1fr;
-  }
-
-  .footer > :nth-child(1) {
-    order: 1;
-  }
-
-  .footer > :nth-child(2) {
-    order: 2;
-  }
-
-  .footer > :nth-child(3) {
-    order: 3;
+  .footer-socials {
+    align-items: flex-end;
   }
 
   .project-row-one {
     grid-template-columns: 4fr 2fr;
-    gap: 4rem;
+    gap: 2rem;
   }
 
   .project-row-two {
     grid-template-columns: 3fr 3fr;
-    gap: 4rem;
+    gap: 2rem;
   }
 
   .project-row-three {
     grid-template-columns: 2fr 4fr;
-    gap: 4rem;
+    gap: 2rem;
+  }
+
+  .space-between-row-footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    height: auto;
+    text-align: end;
+  }
+  .project-images {
+    padding-left: var(--padding-medium);
+    padding-right: var(--padding-medium);
+    padding-top: var(--padding-medium);
+    padding-bottom: var(--padding-medium);
+    gap: 1rem;
+  }
+
+  .text-text-bento {
+    display: grid;
+    grid-template-columns: 1fr 12fr;
+    gap: 1rem;
+  }
+  .project-row-one {
+    grid-template-columns: 4fr 2fr;
+    gap: 3rem;
+  }
+
+  .project-row-two {
+    grid-template-columns: 3fr 3fr;
+    gap: 3rem;
+  }
+
+  .project-row-three {
+    grid-template-columns: 2fr 4fr;
+    gap: 3rem;
   }
 }
 
@@ -1858,26 +1935,16 @@ a.play-icon:hover path {
     padding-top: var(--padding-medium);
   }
 
-  .project-page {
-    padding-right: var(--padding-medium);
-    padding-left: var(--padding-medium);
-    padding-bottom: var(--padding-small);
-    padding-top: var(--padding-tiny);
-  }
-
   .project-images {
     padding-left: var(--padding-ultra);
     padding-right: var(--padding-ultra);
-    padding-top: var(--padding-small);
-    padding-bottom: var(--padding-small);
+    padding-top: var(--padding-medium);
+    padding-bottom: var(--padding-medium);
     gap: 1rem;
   }
 
   .container {
     padding-top: var(--padding-small);
-    padding-bottom: var(--padding-small);
-  }
-  .container-bottom {
     padding-bottom: var(--padding-small);
   }
 
@@ -1891,9 +1958,6 @@ a.play-icon:hover path {
   .width-two-thirds {
     width: 66.666%;
   }
-  .holding-page-title {
-    font-size: 2rem;
-  }
 
   .about-image-detail {
     width: 14rem;
@@ -1904,13 +1968,6 @@ a.play-icon:hover path {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
-  }
-
-  .footer-logo-text {
-    display: flex;
-    flex-direction: row;
-    gap: 1rem;
-    align-items: end;
   }
 
   /*TYPOGRAPHY*/
@@ -1928,6 +1985,7 @@ a.play-icon:hover path {
   h3 {
     font-size: 2.5rem;
     text-wrap: balance; /* Prevents awkward line breaks (like elegant typography) */
+    line-height: 0.8;
   }
 
   /*Mini Details*/
@@ -1946,7 +2004,7 @@ a.play-icon:hover path {
   }
   p {
     font-size: 0.8rem;
-    line-height: 1.3;
+    line-height: 1.5;
   }
 
   /* ----------------------------- */
@@ -1993,15 +2051,30 @@ a.play-icon:hover path {
   /* ---------------------- */
 
   .nav-branding-logo {
-    width: 15rem;
+    overflow: visible;
+  }
+
+  .error-svg {
+    width: 30rem;
+    overflow: visible;
   }
 
   .hero {
-    min-height: 75vh;
+    height: 75vh;
   }
 
   .hero img {
     height: 30rem;
+  }
+
+  .hero picture {
+    height: 30rem;
+  }
+
+  .overlay {
+    position: absolute;
+    inset: 0; /* Covers the entire object */
+    z-index: 1;
   }
 
   /* -------------- */
@@ -2010,7 +2083,6 @@ a.play-icon:hover path {
 
   .space-between-row-footer {
     display: flex;
-    flex-direction: row;
     justify-content: space-between;
     width: 100%;
     height: auto;
@@ -2036,6 +2108,12 @@ a.play-icon:hover path {
 
   .image-bento-two {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .text-text-bento {
+    display: grid;
+    grid-template-columns: 1fr 16fr;
+    gap: 1rem;
   }
 
   .image-bento-three {
@@ -2218,7 +2296,7 @@ a.play-icon:hover path {
     justify-self: center;
   }
   .error-content-wrapper {
-    height: 85vh;
+    height: 80vh;
   }
   /* ------------------------------- */
   /* 📏 FULL-WIDTH BOTTOM SECTION */
